@@ -1,0 +1,28 @@
+{
+  "name": "pomodoro-cli",
+  "version": "1.0.0",
+  "description": "A Pomodoro countdown timer for the terminal, drawn as big digital-clock digits.",
+  "author": {
+    "name": "Mario Frisuelos",
+    "url": "https://www.linkedin.com/in/mario-j-frisuelos-garcia-0912b495/"
+  },
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "pomodoro": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "7.0.2"
+  }
+}
